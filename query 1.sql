@@ -1,0 +1,16 @@
+CREATE DATABASE startersql;
+
+CREATE TABLE users (
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100) NOT NULL,
+email VARCHAR(100) UNIQUE NOT NULL,
+age INT,
+date_of_birth DATE,
+gender ENUM('Male','Female','Others'),
+salary DECIMAL(10,2),
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
+
+SELECT * FROM users;
+
+
